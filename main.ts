@@ -15,6 +15,9 @@
 //   expected keep risk-off pressure on.
 // - Invalidation $1,467.20 is the Dec 8 high: a close above it breaks
 //   the lower-highs sequence and kills the short thesis.
+// - Sizing the call: $1,407 is the line in the sand; a break there opens
+//   $1,327 (Dec 6 low), roughly 6% below the ~$1,420 reference price,
+//   a normal one-day move for ETH in this volatility regime.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
